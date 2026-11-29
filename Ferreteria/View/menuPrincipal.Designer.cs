@@ -193,6 +193,7 @@
             button8.TextAlign = ContentAlignment.MiddleLeft;
             button8.TextImageRelation = TextImageRelation.ImageBeforeText;
             button8.UseVisualStyleBackColor = true;
+            button8.Click += button8_Click_1;
             // 
             // button7
             // 
@@ -208,7 +209,7 @@
             button7.Name = "button7";
             button7.Size = new Size(250, 45);
             button7.TabIndex = 6;
-            button7.Text = "Productos2";
+            button7.Text = "  Ventas";
             button7.TextAlign = ContentAlignment.MiddleLeft;
             button7.TextImageRelation = TextImageRelation.ImageBeforeText;
             button7.UseVisualStyleBackColor = true;

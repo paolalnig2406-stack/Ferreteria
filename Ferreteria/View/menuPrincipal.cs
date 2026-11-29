@@ -182,7 +182,14 @@ namespace Ferreteria.View
 
         private void button7_Click_1(object sender, EventArgs e)
         {
-            Productos2 ventanaProductos = new Productos2();
+            VentasForm ventanaProductos = new VentasForm();
+            ventanaProductos.ShowDialog();
+
+        }
+
+        private void button8_Click_1(object sender, EventArgs e)
+        {
+            DetalleVentasForm ventanaProductos = new  DetalleVentasForm();
             ventanaProductos.ShowDialog();
 
         }

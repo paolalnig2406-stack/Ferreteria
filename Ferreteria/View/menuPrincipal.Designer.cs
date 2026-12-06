@@ -134,6 +134,7 @@
             button11.TextAlign = ContentAlignment.MiddleLeft;
             button11.TextImageRelation = TextImageRelation.ImageBeforeText;
             button11.UseVisualStyleBackColor = true;
+            button11.Click += button11_Click_1;
             // 
             // button10
             // 
@@ -173,7 +174,7 @@
             button9.TextAlign = ContentAlignment.MiddleLeft;
             button9.TextImageRelation = TextImageRelation.ImageBeforeText;
             button9.UseVisualStyleBackColor = true;
-            button9.Click += button9_Click;
+            button9.Click += button9_Click_1;
             // 
             // button8
             // 
@@ -438,6 +439,7 @@
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Menù Principal  - Sistema Ferreteria";
             Load += menuPrincipal_Load;
+            Click += menuPrincipal_Click;
             panel1.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
@@ -453,7 +455,6 @@
         private Button button2;
         private Button button11;
         private Button button10;
-        private Button button9;
         private Button button8;
         private Button button7;
         private Button button6;
@@ -468,5 +469,6 @@
         private Label label3;
         private Label label4;
         private Button button14;
+        private Button button9;
     }
 }

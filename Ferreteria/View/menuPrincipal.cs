@@ -13,6 +13,7 @@ namespace Ferreteria.View
         public menuPrincipal()
         {
             InitializeComponent();
+            //  button9.Click += button9_Click;
         }
 
         // 📌 BOTÓN INICIO (button1)
@@ -189,9 +190,25 @@ namespace Ferreteria.View
 
         private void button8_Click_1(object sender, EventArgs e)
         {
-            DetalleVentasForm ventanaProductos = new  DetalleVentasForm();
+            DetalleVentasForm ventanaProductos = new DetalleVentasForm();
             ventanaProductos.ShowDialog();
 
+        }
+        private void button9_Click_1(object sender, EventArgs e)
+        {
+            InventarioForm ventanaProductos = new InventarioForm();
+            ventanaProductos.ShowDialog();
+        }
+
+        private void menuPrincipal_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button11_Click_1(object sender, EventArgs e)
+        {
+            ReportesForm ventanaProductos = new ReportesForm();
+            ventanaProductos.ShowDialog();
         }
     }
 }

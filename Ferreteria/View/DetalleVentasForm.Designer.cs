@@ -136,6 +136,7 @@
             // 
             dgvDetalleVentas.AllowUserToAddRows = false;
             dgvDetalleVentas.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgvDetalleVentas.BackgroundColor = SystemColors.ButtonHighlight;
             dgvDetalleVentas.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dgvDetalleVentas.Location = new Point(12, 112);
             dgvDetalleVentas.Name = "dgvDetalleVentas";
